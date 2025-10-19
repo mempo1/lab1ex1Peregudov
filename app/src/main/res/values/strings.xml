@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">lab1peregudov</string>
+    <string name="happy_birthday">Happy Birthday!</string>
+    <string name="birthday_message">Wishing you a beautiful\nday full of love and\nhappiness!</string>
+    <string name="balloons_desc">Birthday balloons decoration</string>
+    <string name="confetti_desc">Confetti decoration</string>
+    <string name="cake_desc">Birthday cake</string>
+</resources>
